@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:title="Cari"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <item
+        android:id="@+id/action_filter_all"
+        android:title="Semua Data"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_filter_dipinjam"
+        android:title="Masih Dipinjam"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_filter_telat"
+        android:title="Telat / Kurang"
+        app:showAsAction="never" />
+
+</menu>
